@@ -1,0 +1,2 @@
+from .encoding.mlp_chromosome import MLPChromosome_genotype
+from .algorithm.genetic_algorithm import genetic_algorithm
